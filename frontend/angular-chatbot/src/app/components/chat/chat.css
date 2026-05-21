@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-container {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 260px;
+  background: #202123;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 15px;
+}
+
+.new-chat-btn {
+  background: #19c37d;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  padding: 14px;
+  margin-bottom: 20px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+.chat-item {
+  padding: 14px;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  margin-bottom: 10px;
+
+  background: #2d2f39;
+
+  transition: 0.2s;
+}
+
+.chat-item:hover {
+  background: #3a3d4a;
+}
+
+.chat-item.active {
+  background: #19c37d;
+}
+
+/* CHAT */
+
+.chat-container {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #343541;
+  color: white;
+}
+
+/* HEADER */
+
+.header {
+  padding: 16px 24px;
+  background: #202123;
+
+  display: flex;
+  align-items: center;
+
+  border-bottom: 1px solid #444;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+}
+
+/* MENSAJES */
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+
+  padding: 25px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.message {
+  max-width: 75%;
+
+  padding: 14px 18px;
+
+  border-radius: 14px;
+
+  margin-bottom: 16px;
+
+  line-height: 1.5;
+
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.user {
+  background: #19c37d;
+  margin-left: auto;
+}
+
+.bot {
+  background: #444654;
+}
+
+/* INPUT */
+
+.input-container {
+  display: flex;
+
+  padding: 20px;
+
+  background: #202123;
+
+  border-top: 1px solid #444;
+}
+
+input {
+  flex: 1;
+
+  padding: 14px;
+
+  border-radius: 10px;
+
+  border: none;
+
+  background: #40414f;
+  color: white;
+
+  outline: none;
+}
+
+button {
+  margin-left: 10px;
+
+  padding: 14px 20px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+}
+
+.input-container button {
+  background: #19c37d;
+  color: white;
+}
+
+/* LOADING */
+
+.loading {
+  color: #aaa;
+  font-style: italic;
+}
+
+/* ANIMACIÓN */
+
+@keyframes fadeIn {
+
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
